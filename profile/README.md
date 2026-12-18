@@ -1,4 +1,4 @@
-<h1 align="center">Oy Team</h1>
+<h1 align="center">OyTeam</h1>
 
 <p align="center">
   <picture>
