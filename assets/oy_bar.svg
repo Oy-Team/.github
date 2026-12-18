@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="oyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 图标底：中心 (44,50) -->
+  <rect x="6" y="12" width="76" height="76" rx="20" fill="url(#oyGrad)"/>
+
+  <!-- O：外边界 x[18,46] y[36,64]，中心 (32,50) -->
+  <circle cx="32" cy="50" r="10.5" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+
+  <!-- Y：外边界 x[50,70] y[34.5,65.5]，中心 (60,50) -->
+  <path d="M53.5 38 L60 50 L60 62 M66.5 38 L60 50"
+        fill="none" stroke="#FFFFFF" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 文字：基线 y=66，垂直中心约 50，与图标对齐 -->
+  <text x="98" y="66"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="44" font-weight="800" letter-spacing="-1"
+        fill="#0F172A">OyTeam</text>
+</svg>
